@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796022206,
-        "narHash": "sha256-e8vmHmIQAKuo0kWKHKAGdsGPerjpk0VuLvSu22EAivI=",
+        "lastModified": 1796142156,
+        "narHash": "sha256-4PhZGz54u08gZ6S1Uz4KAjXqtcI7dfD6oM+B6j37FKk=",
         "owner": "asus-linux-drivers",
         "repo": "asus-numberpad-driver",
-        "rev": "ce722c40eb63551eacf6e7c6b0b6b2a8e31a6c1d",
+        "rev": "1f4d7c131c2fca17cba149dceaad2d832acde108",
         "type": "github"
       },
       "original": {
@@ -185,11 +185,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796096947,
-        "narHash": "sha256-gz6mKcV0TF0PEBp3/vbTybXD/QF3YA2DDcM+1LuG64I=",
+        "lastModified": 1796151197,
+        "narHash": "sha256-kjYkw1SZ73ptXPO+kbPkuxM4OfODvm9jBu6xYmOErVg=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "6246c873ccb8d6cac6612e81d453d08f68ad6614",
+        "rev": "08c4d509483e66b83da15a3db511307bb5b8ffad",
         "type": "github"
       },
       "original": {
