@@ -37,10 +37,11 @@ in
       user = cfg.user;
       group = "users";
       dataDir = "/home/${cfg.user}";
+      overrideFolders = false;
+      overrideDevices = false;
       guiAddress = "127.0.0.1:8384";
       settings.gui.insecureSkipHostcheck = true;
     };
-
     services.nginx.virtualHosts."syncthing.${hostName}" = {
       locations."/".proxyPass = "http://127.0.0.1:8384";
       locations."/".proxyWebsockets = true;
