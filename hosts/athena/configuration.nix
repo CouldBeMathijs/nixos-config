@@ -10,7 +10,10 @@
   gnome-boxes.enable = true;
   niri.enable = true;
   sddm-minimal-theme.enable = true;
-  syncthing.enable = true;
+  syncthing = {
+    enable = true;
+    name = "mathijs";
+  };
   tailscale.enable = true;
   virtualisation.vmware.host.enable = true;
 
