@@ -24,12 +24,11 @@
   pihole.enable = true;
   lix.enable = false;
   transmission-custom.enable = true;
-  /*
-    immich = {
-      enable = true;
-      mediaLocation = "/mnt/storage/immich";
-    };
-  */
+  syncthing = {
+    enable = true;
+    user = "zeus";
+  };
+
   restic-server = {
     enable = true;
     dataDir = "/mnt/storage/backups";
@@ -91,12 +90,12 @@
   services.avahi = {
     enable = true;
     nssmdns4 = true;
-    publish = {
-      enable = true;
-      addresses = true;
-      domain = true;
-      workstation = true;
-      userServices = true;
+    settings = {
+      publish = {
+        publish-addresses = true;
+        publish-domain = true;
+        publish-workstation = true;
+      };
     };
   };
 

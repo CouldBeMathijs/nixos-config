@@ -17,7 +17,10 @@
   gaming.steam.enable = true;
   gaming.heroic.enable = true;
   tailscale.enable = true;
-  syncthing.enable = true;
+  syncthing = {
+    enable = true;
+    name = "mathijs";
+  };
 
   locale.code = "en_IE";
 
