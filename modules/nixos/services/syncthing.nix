@@ -31,6 +31,8 @@ in
       user = "mathijs";
       group = "users";
       dataDir = "/home/mathijs/.config/syncthing";
+      overrideFolders = false;
+      overrideDevices = false;
     };
 
     services.udev.extraRules = ''

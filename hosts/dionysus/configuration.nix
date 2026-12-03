@@ -41,7 +41,6 @@
   imports = [
     ./../../modules/nixos
     ./../../modules/nixos/desktop.nix
-    ./../athena/external-backup.nix
   ];
   services = {
     envfs.enable = true;
@@ -55,6 +54,17 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+    ];
+  };
+
+  fileSystems."/mnt/external-backup" = {
+    device = "/dev/disk/by-uuid/ac21d4ec-7a5e-4836-bcdb-9430dd641c94";
+    fsType = "ext4";
+    options = [
+      "noauto"
+      "x-systemd.automount"
+      "nofail"
+      "x-systemd.idle-timeout=5min"
     ];
   };
 
