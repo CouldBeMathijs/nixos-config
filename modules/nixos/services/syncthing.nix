@@ -36,7 +36,7 @@ in
       enable = true;
       user = cfg.user;
       group = "users";
-      dataDir = "/home/${cfg.user}/.config/syncthing";
+      dataDir = "/home/${cfg.user}";
       guiAddress = "127.0.0.1:8384";
       settings.gui.insecureSkipHostcheck = true;
     };
