@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797953676,
-        "narHash": "sha256-eTpn0/UspcLfGjI7yEOM1nqLJDhJ8VmU4eCmu0zNw68=",
+        "lastModified": 1798110149,
+        "narHash": "sha256-cDtkMrI19sO4aHTcf1d6fSVSZYzI8InJqI76N/foa6k=",
         "owner": "asus-linux-drivers",
         "repo": "asus-numberpad-driver",
-        "rev": "829758e88abb47a54620aa02b6ce6ec17fbd2f3c",
+        "rev": "a4205c25da8d24e4920b8ad18a205a65f89cf337",
         "type": "github"
       },
       "original": {
@@ -122,11 +122,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
