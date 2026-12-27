@@ -23,7 +23,7 @@ in
       killall # Kill all instances of a program
       libjxl # Superior images
       p7zip # Compression and stuff
-      pbpctrl # Control Pixel Buds Pro from the cli
+      # pbpctrl # Control Pixel Buds Pro from the cli
       ripgrep # Better grep
       tmux # Cause sometimes that's useful
       tree # Tree folder view

@@ -12,7 +12,7 @@
   sddm-minimal-theme.enable = true;
   syncthing = {
     enable = true;
-    name = "mathijs";
+    user = "mathijs";
   };
   tailscale.enable = true;
   virtualisation.vmware.host.enable = true;
