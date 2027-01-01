@@ -4,6 +4,7 @@
 
 {
   pkgs,
+  pkgs-stable,
   config,
   lib,
   ...
@@ -18,7 +19,10 @@
   locale.code = "en_IE";
   tailscale.enable = true;
   optical.ripping.enable = true;
-  syncthing.enable = true;
+  syncthing = {
+    enable = true;
+    user = "mathijs";
+  };
 
   # Virtmanager & GPU Acceleration Config
   gnome-boxes.enable = true;
