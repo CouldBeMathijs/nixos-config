@@ -7,11 +7,12 @@
     ../../modules/home-manager/desktop.nix
   ];
 
-  shell.zsh.enable = true;
-  niri-config.enable = true;
   dosbox.enable = true;
+  gramps.enable = true;
   helix.enable = true;
+  niri-config.enable = true;
   ollama.enable = true;
+  shell.zsh.enable = true;
   vivaldi.enable = true;
   vscodium.enable = true;
 
